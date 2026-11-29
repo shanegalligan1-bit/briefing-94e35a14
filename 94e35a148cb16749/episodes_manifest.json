@@ -618,5 +618,15 @@
     "duration": "04:29",
     "pubDate": "Sat, 28 Nov 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Daily Briefing — Sunday, November 29, 2026",
+    "description": "Anthropic's IPO aftermath and the Fable/Mythos 5.2 launch; Salesforce's Agentforce Coworker tops 185,000 users as usage soars 21x; Iran reportedly used Starlink in attacks on the US amid a record Thanksgiving shopping weekend; Ireland's government backs Health Minister Carroll MacNeill through the HSE sacking fallout as tributes continue for PJ Gallagher; a wild horse roundup in the Ochocos faces a legal challenge as Central Oregon eases into winter; Man Utd are hammered 4-0 by Brentford on Pochettino's toxic Old Trafford debut; and the 6-4 Seahawks head to the 9-1 49ers for a huge NFC West showdown.",
+    "filename": "2026-11-29.mp3",
+    "size_bytes": 5026421,
+    "duration": "05:14",
+    "pubDate": "Sun, 29 Nov 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
