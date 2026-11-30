@@ -628,5 +628,15 @@
     "duration": "04:10",
     "pubDate": "Sun, 29 Nov 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Daily Briefing — Monday, November 30, 2026",
+    "description": "Two weeks after Anthropic's blockbuster Nasdaq debut, the company keeps shipping with Claude Fable and Mythos five-point-two; Salesforce and Microsoft team up on Copilotforce as Agentforce Coworker usage keeps soaring; Ukraine and Russia swap POWs but reach no ceasefire in Istanbul talks; Ireland's Health Minister Carroll MacNeill faces a defining week over the HSE sacking fallout amid heavy rain warnings for Cork; a quiet news weekend in Central Oregon ahead of wet, cool Bend weather; Pochettino admits the job is tougher than expected after a second straight 4-0 Man Utd defeat; and the Seahawks fall 20-17 to the division-leading 49ers.",
+    "filename": "2026-11-30.mp3",
+    "size_bytes": 4093536,
+    "duration": "04:16",
+    "pubDate": "Mon, 30 Nov 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
