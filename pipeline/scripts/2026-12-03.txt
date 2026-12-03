@@ -1,0 +1,19 @@
+Good morning, Shane. Here's your daily briefing for Thursday, December third, twenty twenty-six.
+
+We'll start with Anthropic. On Monday, the company announced it's delaying the release of its next AI model by at least six weeks so it can focus on security. In a blog post, CEO Dario Amodei said, quote, "Race to the Top does not mean rushing to build safe AI faster than others can build unsafe AI," end quote. He said Anthropic has found and fixed more than eighteen thousand security issues inside its own systems, and that going forward, the company will wait two weeks after training each new model before using it to train the next one. Amodei also renewed his call for Congress to be able to halt development of any model that becomes too powerful for its own creators to contain. The announcement comes just weeks after Anthropic's Wall Street debut.
+
+Over in Salesforce land, the company posted record third-quarter results yesterday. Revenue came in at eleven point six billion dollars, up thirteen percent from a year ago, with non-GAAP earnings per share up twenty-seven percent. The company's Data 360 platform ingested a staggering one hundred seventy-seven trillion records during the quarter, up four hundred sixty-one percent year over year, as AI-driven workloads keep climbing. Marc Benioff called it the highest revenue quarter in company history. Salesforce also nudged its full-year guidance slightly higher, even as a stronger dollar trimmed some of the currency tailwind it had been counting on.
+
+Turning to world and US news: the diplomatic push to end the war in Ukraine is still grinding forward. Trump's envoys, Steve Witkoff and Jared Kushner, have been holding more rounds of talks, and both sides continue to describe the process as moving constructively, even though the hardest sticking points remain unresolved. Back in Washington, lawmakers are still working through funding fights as the lame-duck session winds down, with another deadline on the calendar in the weeks ahead.
+
+In Ireland, the HSE leadership saga is still playing out. Health Minister Jennifer Carroll MacNeill continues to face pressure from opposition TDs demanding more clarity on the timeline behind the sacking of HSE chief executive Anne O'Connor, while the HSE board maintains the decision to remove her was made independently. Expect more questions in the Dáil as the story continues to unfold.
+
+Here in Central Oregon, KTVZ reports that free workshops and support groups are being offered in Bend this month for people coping with grief and loss over the holidays. Meanwhile, OPB's ongoing look into Central Oregon's county auditor's office continues, with reporters describing a paper trail full of roadblocks.
+
+As for the weather here in Bend: forecasters are calling for rain, possibly mixing with snow at higher elevations, with highs around forty degrees today and a high chance of precipitation. Tonight looks cloudy with lows dropping into the upper twenties to lower thirties. Friday should stay mostly cloudy with a smaller chance of high-elevation snow, so bundle up and watch the roads.
+
+In soccer, it was a rough night for Manchester United. They fell two-to-one away at Newcastle on Wednesday, with Harvey Barnes scoring twice for the home side before Luke Shaw headed in a late consolation goal for United. It's now three league games without a win for manager Mauricio Pochettino, and United sit nineteenth in the table. They'll look to bounce back this Saturday when they host Coventry City at Old Trafford.
+
+And finally, the Seahawks. Seattle sits at six and five and is using this week to rest up before a big one. They'll host the red-hot Giants, who are seven and three and a tie, at Lumen Field on December thirteenth. Expect plenty of playoff-picture buzz building toward that one.
+
+That's your briefing. Have a good day, Shane.
