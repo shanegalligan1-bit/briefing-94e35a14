@@ -688,5 +688,15 @@
     "duration": "04:28",
     "pubDate": "Sat, 05 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Daily Briefing — Sunday, December 6, 2026",
+    "description": "Anthropic and OpenAI join Amazon, Apple, Google, Microsoft and others in a joint push for faster post-quantum cryptography migration, weeks after Anthropic's IPO close and its Claude Fable and Mythos five-point-two launch; Salesforce's Q3 earnings quietly drop the Agentforce ARR figure it touted all year as it rolls out new per-action metering for seatless enterprise agents; a Russian missile strike kills four at a Kyiv shopping mall and Germany summons Moscow's ambassador over a drone strike near its embassy, as Washington races a December eleventh funding deadline and Nvidia's Jensen Huang faces Senate questioning over China chip sales; Ireland's HSE leadership dispute continues in Cork, Wegovy tablets arrive at Irish pharmacies in January, and petrol bombs are seized in Derry; Summit High's boys cross-country team takes fourth at Nike Nationals and Bend's Christmas Parade honors the Silver Rail victims; a cool, partly cloudy Sunday in Bend; Manchester United get Mauricio Pochettino his first league win over Coventry after a fan-protest-delayed kickoff; and the 6-5 Seahawks host the Dallas Cowboys on Monday Night Football.",
+    "filename": "2026-12-06.mp3",
+    "size_bytes": 4151632,
+    "duration": "04:19",
+    "pubDate": "Sun, 06 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
