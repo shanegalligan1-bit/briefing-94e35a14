@@ -1,0 +1,19 @@
+Good morning, Shane. Here's your daily briefing for Monday, December seventh, twenty twenty-six.
+
+Starting with AI. Anthropic's chief scientist Jared Kaplan published a piece this week walking through the company's pretraining loss curves, and making the case for using that loss data to pace how fast frontier AI capabilities advance. It's a more technical, behind-the-scenes look at how Anthropic thinks about its own progress. That came a day after Anthropic and OpenAI put out a fresh joint statement on cryptography, saying their researchers found real weaknesses while stress-testing unreleased models, and renewing the push for a faster move to post-quantum encryption standards. Separately, Claude had a brief outage earlier today; Anthropic identified the cause quickly and says service has largely recovered.
+
+Over at Salesforce, the big theme coming out of this year's Dreamforce is what Marc Benioff is calling "AIforce" — a harness that opens up Salesforce's data, workflows, and governance tools to outside AI agents and models. The company's newsroom is also pushing a concept it's calling "multiplayer AI," framing the next phase of enterprise AI as less about making individual workers smarter and more about making the whole company smarter together. Worth watching how that message lands given the scrutiny Salesforce has faced lately over its Agentforce numbers.
+
+In Washington, Congress is back from recess facing a hard deadline of December eleventh to avoid another government shutdown. The main sticking point in the funding talks is a dispute over limits on Iran war funding, and with the holidays bearing down, leadership on both sides is under pressure to get a deal done this week.
+
+Over in Ireland, Health Minister Jennifer Carroll MacNeill is facing more questions today over claims she contacted a hospital to get someone reinstated on a treatment list; she's expected to face further questioning in the Dáil. Dublin city is also rolling out a twelve-month pilot of "safety wardens" — two mobile teams who'll patrol busy parts of the city centre to help people feel safer on the streets. And Tánaiste Simon Harris has written to financial services firms telling them not to market or sell financial products inside schools.
+
+Closer to home, Bend city leaders are continuing to push for housing options at every income level, as home prices keep outpacing local wages. And out in southeast Bend, the city's planning a new roundabout at Fifteenth Street and Ferguson Road, with an open house coming up for residents who want to weigh in.
+
+As for the weather here in Bend: expect a partly sunny day with a high near forty-six degrees. Tonight turns partly cloudy with a low around thirty-one, and there's no real chance of rain or snow in the forecast.
+
+In soccer, Manchester United picked up a much-needed win this weekend, beating Coventry three to one — Mauricio Pochettino's first league win over that opponent — after United had dropped a two to one decision away at Newcastle a few days earlier. It's a step in the right direction for a club still trying to find consistency under its new manager.
+
+And finally, the Seahawks. Seattle, sitting at six and five, hosts the five and seven Dallas Cowboys tonight at Lumen Field for Monday Night Football, and the Seahawks are solid favorites heading in. Seattle's defense has been stingy all season, allowing under eighteen points a game, while Dallas brings one of the league's most explosive offenses behind Dak Prescott and CeeDee Lamb. Jaxon Smith-Njigba has had a huge year for Seattle and will be one to watch under the lights.
+
+That's your briefing. Have a good Monday, Shane.
