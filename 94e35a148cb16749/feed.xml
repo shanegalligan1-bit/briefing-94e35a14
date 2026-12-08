@@ -10,6 +10,15 @@
     <itunes:category text="News" />
     <atom:link href="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily Briefing — Tuesday, December 8, 2026</title>
+      <description>Anthropic and OpenAI's joint post-quantum cryptography statement and Jared Kaplan's pretraining-loss-curve research; Salesforce's Dreamforce follow-through on 'AIforce,' Claudeforce, Agentforce Coworker and the new Koa reasoning model; Congress racing a December eleventh shutdown deadline over Iran war funding; Ireland's HSE leadership crisis as Cork hospital CEO Jennifer Kearney says she felt threatened by the Health Minister; a federal judge clears the China Hat homeless camp closure near Bend and a damning report on the Deschutes County sheriff; a partly sunny Tuesday in Bend; Manchester United's 3-1 win over Coventry gives Pochettino his first league win; and the 7-5 Seahawks blow out the Cowboys 36-10 on Monday Night Football.</description>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0800</pubDate>
+      <enclosure url="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-08.mp3" length="4251942" type="audio/mpeg" />
+      <guid isPermaLink="false">https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-08.mp3</guid>
+      <itunes:duration>04:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Briefing — Monday, December 7, 2026</title>
       <description>Anthropic's Jared Kaplan details how pretraining loss curves could pace frontier AI capability, a day after Anthropic and OpenAI say their researchers found real cryptographic weaknesses while testing unreleased models and renew the post-quantum push, plus a brief Claude outage resolved; Salesforce's Dreamforce recap pushes 'AIforce' and a new 'multiplayer AI' framing for the enterprise; Congress returns to Washington facing a December eleventh shutdown deadline with Iran war funding limits the key sticking point; Ireland's Health Minister Carroll MacNeill faces fresh questions over treatment-list claims, Dublin pilots city-centre safety wardens, and Simon Harris warns financial firms off marketing in schools; Bend pushes housing at all income levels and plans a new SE roundabout; a partly sunny, mild Monday in Bend; Manchester United beat Coventry 3-1 for Pochettino's first league win there after a loss at Newcastle; and the 6-5 Seahawks host the 5-7 Cowboys as favorites on Monday Night Football.</description>
       <pubDate>Mon, 07 Dec 2026 06:00:00 -0800</pubDate>

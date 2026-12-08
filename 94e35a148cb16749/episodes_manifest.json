@@ -708,5 +708,15 @@
     "duration": "03:51",
     "pubDate": "Mon, 07 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Daily Briefing — Tuesday, December 8, 2026",
+    "description": "Anthropic and OpenAI's joint post-quantum cryptography statement and Jared Kaplan's pretraining-loss-curve research; Salesforce's Dreamforce follow-through on 'AIforce,' Claudeforce, Agentforce Coworker and the new Koa reasoning model; Congress racing a December eleventh shutdown deadline over Iran war funding; Ireland's HSE leadership crisis as Cork hospital CEO Jennifer Kearney says she felt threatened by the Health Minister; a federal judge clears the China Hat homeless camp closure near Bend and a damning report on the Deschutes County sheriff; a partly sunny Tuesday in Bend; Manchester United's 3-1 win over Coventry gives Pochettino his first league win; and the 7-5 Seahawks blow out the Cowboys 36-10 on Monday Night Football.",
+    "filename": "2026-12-08.mp3",
+    "size_bytes": 4251942,
+    "duration": "04:26",
+    "pubDate": "Tue, 08 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
