@@ -10,6 +10,15 @@
     <itunes:category text="News" />
     <atom:link href="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily Briefing — Wednesday, December 9, 2026</title>
+      <description>Anthropic and OpenAI's latest post-quantum cryptography statement and Jared Kaplan's pretraining-loss-curve research; Salesforce's Q3 earnings lean on 'Agentic Work Units' as Agentforce ARR disclosure disappears, plus the new ChatGPTforce and AIforce expansion; the Pentagon weighs cutting Ukraine aid over a possible shutdown; Germany's AfD wins its first state premiership and Israel's Eisenkot moves to form a government; Ireland's UNIFIL withdrawal fears and falling immigration numbers; a Bend bear-spray chase and Mt. Bachelor's Saturday opening; a breezy, rainy Wednesday in Bend ahead of a weekend Winter Storm Watch; Pochettino's first Man Utd league win over Coventry; and the 7-5 Seahawks' 36-10 rout of the Cowboys.</description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0800</pubDate>
+      <enclosure url="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-09.mp3" length="4753075" type="audio/mpeg" />
+      <guid isPermaLink="false">https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-09.mp3</guid>
+      <itunes:duration>04:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Briefing — Tuesday, December 8, 2026</title>
       <description>Anthropic and OpenAI's joint post-quantum cryptography statement and Jared Kaplan's pretraining-loss-curve research; Salesforce's Dreamforce follow-through on 'AIforce,' Claudeforce, Agentforce Coworker and the new Koa reasoning model; Congress racing a December eleventh shutdown deadline over Iran war funding; Ireland's HSE leadership crisis as Cork hospital CEO Jennifer Kearney says she felt threatened by the Health Minister; a federal judge clears the China Hat homeless camp closure near Bend and a damning report on the Deschutes County sheriff; a partly sunny Tuesday in Bend; Manchester United's 3-1 win over Coventry gives Pochettino his first league win; and the 7-5 Seahawks blow out the Cowboys 36-10 on Monday Night Football.</description>
       <pubDate>Tue, 08 Dec 2026 06:00:00 -0800</pubDate>
