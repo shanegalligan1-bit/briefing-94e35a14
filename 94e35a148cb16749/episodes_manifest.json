@@ -778,5 +778,15 @@
     "duration": "04:30",
     "pubDate": "Mon, 14 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Daily Briefing — Tuesday, December 15, 2026",
+    "description": "Anthropic tightens Claude's usage policy against cryptography-breaking after a joint weakness disclosure with OpenAI, and Microsoft's Brad Smith calls for legal limits on dangerous AI; Salesforce and SharkNinja pilot a live AI video and voice support agent called Glimpse on Agentforce; G20 leaders in Doral see Trump announce a Christmas ceasefire between Russia and Ukraine; Ireland mourns Defence Forces soldier Reuben Norney and the Taoiseach pushes a united European line on Russia at the G20; the Ian Cranston retrial continues in Bend with dueling opening statements; a mostly sunny but breezy Tuesday in Bend after overnight rain; Man Utd's 2-1 loss at Crystal Palace ahead of facing Arsenal; and the 8-5 Seahawks routing the Giants 38-10 ahead of a trip to Philadelphia to face the Eagles.",
+    "filename": "2026-12-15.mp3",
+    "size_bytes": 4137422,
+    "duration": "04:19",
+    "pubDate": "Tue, 15 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
