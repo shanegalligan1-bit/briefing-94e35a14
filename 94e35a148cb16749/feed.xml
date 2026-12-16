@@ -10,6 +10,15 @@
     <itunes:category text="News" />
     <atom:link href="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily Briefing — Wednesday, December 16, 2026</title>
+      <description>Anthropic's cryptography-use ban takes effect across its frontier models alongside new Risk Report updates on misalignment and AI R&D risk; Salesforce touts a record agentic-commerce Cyber Week and expands Agentforce to AWS Marketplace in Singapore; Russia adds a third Christmas-period ceasefire pause with Ukraine as Zelenskyy stays cautious; Ireland's Health Minister Jennifer Carroll MacNeill faces pressure over her Dáil account of a hospital patient friendship; the Ian Cranston retrial continues in Bend with a seated jury and dueling opening statements; a mostly sunny Wednesday in Bend with a slight chance of snow; Man Utd sit near the relegation zone after their Crystal Palace loss ahead of facing Arsenal; and the 8-5 Seahawks ride their blowout of the Giants into a trip to face the Eagles.</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0800</pubDate>
+      <enclosure url="https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-16.mp3" length="4393213" type="audio/mpeg" />
+      <guid isPermaLink="false">https://shanegalligan1-bit.github.io/briefing-94e35a14/94e35a148cb16749/episodes/2026-12-16.mp3</guid>
+      <itunes:duration>04:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Briefing — Tuesday, December 15, 2026</title>
       <description>Anthropic tightens Claude's usage policy against cryptography-breaking after a joint weakness disclosure with OpenAI, and Microsoft's Brad Smith calls for legal limits on dangerous AI; Salesforce and SharkNinja pilot a live AI video and voice support agent called Glimpse on Agentforce; G20 leaders in Doral see Trump announce a Christmas ceasefire between Russia and Ukraine; Ireland mourns Defence Forces soldier Reuben Norney and the Taoiseach pushes a united European line on Russia at the G20; the Ian Cranston retrial continues in Bend with dueling opening statements; a mostly sunny but breezy Tuesday in Bend after overnight rain; Man Utd's 2-1 loss at Crystal Palace ahead of facing Arsenal; and the 8-5 Seahawks routing the Giants 38-10 ahead of a trip to Philadelphia to face the Eagles.</description>
       <pubDate>Tue, 15 Dec 2026 06:00:00 -0800</pubDate>
