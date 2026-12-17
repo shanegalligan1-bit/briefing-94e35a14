@@ -75,6 +75,15 @@ jobs:
           # ssize_t), which broke the 2026-10-25 render. Pinning avoids pip picking up
           # that regression again.
           pip install "kokoro>=0.9.4" soundfile numpy "murmurhash==1.0.15" "cymem==2.0.13" "preshed==3.0.13" "srsly==2.5.4"
+          # spacy registers spacy-curated-transformers (a transitive dep pulled in via
+          # misaki[en]/spacy) as an entry point, and spacy.load() eagerly imports every
+          # registered entry point even though Kokoro's G2P never uses the transformer
+          # pipeline. As of the current torch CPU wheel, curated-transformers' module-level
+          # `@torch.jit.script` decorator breaks: AttributeError: module 'torch.jit' has
+          # no attribute 'script' (removed/renamed in newer torch), which crashed the
+          # 2026-12-17 render before any audio was produced. Uninstalling the unused
+          # package removes its entry point so spacy.load() no longer imports it.
+          pip uninstall -y spacy-curated-transformers curated-transformers || true
 
       - name: Render
         if: steps.files.outputs.list != ''
