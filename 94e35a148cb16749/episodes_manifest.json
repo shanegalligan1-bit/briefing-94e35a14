@@ -808,5 +808,15 @@
     "duration": "04:46",
     "pubDate": "Thu, 17 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Daily Briefing — Friday, December 18, 2026",
+    "description": "Anthropic launches Claude Conjectures, an open biology-research catalog backed by up to $100 million in grants, and adds beta voice conversations to Claude Code; Salesforce posts a strong Q3 and unveils metered pricing for enterprise AI agents alongside new Agent Identity and Agent Memory features; Iran widens Hormuz shipping attacks and Israeli fire kills four UN peacekeepers in Syria as the UN Security Council stays deadlocked over a new Secretary-General and the EU signs a free trade deal with India; Ireland's Dáil rises for Christmas after an HSE-dominated session and the Seanad votes on scrapping the UN triple lock; Deschutes County Commissioner Patti Adair announces her retirement as the board splits on a 700-home Bend rezone; a rainy Friday in Bend easing into a wet weekend; Man Utd's 2-1 loss at Crystal Palace leaves them joint-bottom ahead of facing Arsenal; and the 8-5 Seahawks rout the Giants 38-10 ahead of a trip to Philadelphia.",
+    "filename": "2026-12-18.mp3",
+    "size_bytes": 4362702,
+    "duration": "04:33",
+    "pubDate": "Fri, 18 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
