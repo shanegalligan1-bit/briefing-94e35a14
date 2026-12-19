@@ -9,6 +9,16 @@ Usage: python3 generate_feed.py <base_url>
 import json
 import sys
 import email.utils
+from xml.sax.saxutils import escape, unescape
+
+
+def x(text):
+    """XML-escape text (&, <, >) without double-escaping already-escaped input.
+
+    A bare '&' (e.g. "R&D") makes the whole feed invalid XML, and Apple Podcasts
+    then refuses it with 'server or feed cannot be found'.
+    """
+    return escape(unescape(str(text)))
 
 CHANNEL_TITLE = "Shane's Daily Briefing (Private)"
 CHANNEL_DESC = "A private daily news briefing: AI/Anthropic, world news, Ireland, Central Oregon, and sports (Man Utd, Seahawks). Not intended for public distribution."
@@ -59,20 +69,20 @@ def main():
     for ep in episodes_sorted:
         audio_url = f"{base_url}/episodes/{ep['filename']}"
         items_xml.append(ITEM_TEMPLATE.format(
-            title=ep["title"],
-            description=ep["description"],
+            title=x(ep["title"]),
+            description=x(ep["description"]),
             pubDate=ep["pubDate"],
-            audio_url=audio_url,
+            audio_url=x(audio_url),
             size_bytes=ep["size_bytes"],
-            guid=audio_url,
+            guid=x(audio_url),
             duration=ep["duration"],
         ))
 
     feed = FEED_TEMPLATE.format(
-        channel_title=CHANNEL_TITLE,
+        channel_title=x(CHANNEL_TITLE),
         base_url=base_url,
         lang=CHANNEL_LANG,
-        description=CHANNEL_DESC,
+        description=x(CHANNEL_DESC),
         author=CHANNEL_AUTHOR,
         feed_url=feed_url,
         items="\n".join(items_xml),
