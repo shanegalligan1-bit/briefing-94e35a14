@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-title" content="Briefing">
 <title>Daily Briefing: read along</title>
 <style>
   :root { color-scheme: light dark; --bg:#fbfaf7; --fg:#1d1d1f; --dim:#6b6b70; --hi:#ffe9a8; --hifg:#1d1d1f; --bar:#ffffffee; --line:#e3e1dc; }
@@ -31,7 +32,7 @@
 <header>
   <h1 id="title">Daily Briefing</h1>
   <audio id="au" controls preload="metadata"></audio>
-  <div class="row"><a href="read.html">All episodes</a><label><input type="checkbox" id="follow" checked> Follow along</label><a id="prev" href="#">&larr; Previous day</a><a id="next" href="#">Next day &rarr;</a></div>
+  <div class="row"><a href="read.html?d=latest">Latest</a><a href="read.html">All episodes</a><label><input type="checkbox" id="follow" checked> Follow along</label><a id="prev" href="#">&larr; Previous day</a><a id="next" href="#">Next day &rarr;</a></div>
 </header>
 <main id="text"><p class="note">Loading&hellip;</p></main>
 <script>
@@ -100,7 +101,23 @@
     if (n >= 0 && document.getElementById("follow").checked) spans[n].scrollIntoView({ block: "center", behavior: "smooth" });
   }
 
+  if (d === "latest") {
+    // Stable link for the home screen: always opens the newest episode.
+    fetch("episodes_manifest.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (eps) {
+        eps = Array.isArray(eps) ? eps : eps.episodes || [];
+        var newest = eps.map(function (e) { return e.date; }).sort().pop();
+        if (!newest) throw 0;
+        load(newest);
+      })
+      .catch(function () { listAll(); });
+    return;
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) { listAll(); return; }
+  load(d);
+
+  function load(d) {
   var when = new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
   document.getElementById("title").textContent = "Daily Briefing \u2014 " + when;
   document.title = "Briefing " + d;
@@ -123,6 +140,7 @@
         })
         .catch(function () { note("No text found for " + d + "."); });
     });
+  }
 })();
 </script>
 </body>
