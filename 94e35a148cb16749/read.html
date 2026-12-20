@@ -20,6 +20,10 @@
   span.c { border-radius:4px; padding:1px 0; cursor:pointer; transition:background .15s; }
   span.c.on { background:var(--hi); color:var(--hifg); box-shadow:0 0 0 3px var(--hi); }
   span.c.done { color:var(--dim); }
+  a.ep { display:block; text-decoration:none; color:inherit; padding:14px 0; border-bottom:1px solid var(--line); }
+  .ep-t { font:600 17px/1.3 -apple-system, system-ui, sans-serif; }
+  .ep-m { font:13px -apple-system, system-ui, sans-serif; color:var(--dim); margin:2px 0 6px; }
+  .ep-d { font-size:15px; line-height:1.45; color:var(--dim); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
   .note { font:14px -apple-system, system-ui, sans-serif; color:var(--dim); }
 </style>
 </head>
@@ -27,7 +31,7 @@
 <header>
   <h1 id="title">Daily Briefing</h1>
   <audio id="au" controls preload="metadata"></audio>
-  <div class="row"><label><input type="checkbox" id="follow" checked> Follow along</label><a id="prev" href="#">&larr; Previous day</a><a id="next" href="#">Next day &rarr;</a></div>
+  <div class="row"><a href="read.html">All episodes</a><label><input type="checkbox" id="follow" checked> Follow along</label><a id="prev" href="#">&larr; Previous day</a><a id="next" href="#">Next day &rarr;</a></div>
 </header>
 <main id="text"><p class="note">Loading&hellip;</p></main>
 <script>
@@ -53,6 +57,27 @@
     return out;
   }
 
+  function listAll() {
+    document.getElementById("title").textContent = "Shane's Daily Briefing: all episodes";
+    document.title = "Daily Briefing: all episodes";
+    au.style.display = "none"; document.querySelector(".row").style.display = "none";
+    fetch("episodes_manifest.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (eps) {
+        eps = (Array.isArray(eps) ? eps : eps.episodes || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+        box.textContent = "";
+        eps.forEach(function (e) {
+          var a = document.createElement("a"); a.className = "ep"; a.href = "?d=" + e.date;
+          var h = document.createElement("div"); h.className = "ep-t"; h.textContent = String(e.title || e.date).replace(/^Daily Briefing\s*[\u2014-]\s*/, "");
+          var m = document.createElement("div"); m.className = "ep-m"; m.textContent = (e.duration || "") + (e.transcript ? " \u00b7 timed captions" : " \u00b7 full text");
+          var s = document.createElement("div"); s.className = "ep-d"; s.textContent = e.description || "";
+          a.appendChild(h); a.appendChild(m); a.appendChild(s); box.appendChild(a);
+        });
+        if (!eps.length) note("No episodes yet.");
+      })
+      .catch(function () { note("Could not load the episode list."); });
+  }
+
   function draw() {
     box.textContent = ""; spans = [];
     var p = document.createElement("p");
@@ -75,7 +100,7 @@
     if (n >= 0 && document.getElementById("follow").checked) spans[n].scrollIntoView({ block: "center", behavior: "smooth" });
   }
 
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) { note("No episode date given. Open this page from an episode's link."); return; }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) { listAll(); return; }
   var when = new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
   document.getElementById("title").textContent = "Daily Briefing \u2014 " + when;
   document.title = "Briefing " + d;
