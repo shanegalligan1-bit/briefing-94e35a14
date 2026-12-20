@@ -828,5 +828,15 @@
     "duration": "04:48",
     "pubDate": "Sat, 19 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Daily Briefing — Sunday, December 20, 2026",
+    "description": "Anthropic restricts pretraining research on its next Opus model and unveils Claude Conjectures with up to $100 million in biology research grants; Salesforce posts a strong Q3 FY27 but rolls out new metered Agentforce pricing splitting personal and enterprise agents; Hungary lifts its veto on Ukraine's EU accession as Russia strikes Ukraine and Lampedusa's migrant-boat death toll rises to nineteen; Ireland's Council of State weighs the triple lock's constitutionality as Fórsa suspends planned Aer Lingus strikes; a Deschutes County jury acquits Ian Cranston of all charges in the Barry Washington Jr. shooting; a winter storm warning hits the Cascades through Tuesday; Man Utd sit nineteenth ahead of facing league-leading Arsenal; and the 9-5 Seahawks beat the Eagles 25-17 to hold the NFC's seventh seed.",
+    "filename": "2026-12-20.mp3",
+    "size_bytes": 3912142,
+    "duration": "04:04",
+    "pubDate": "Sun, 20 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
