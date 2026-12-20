@@ -7,6 +7,11 @@ For each script: renders Kokoro audio, overwrites 94e35a148cb16749/episodes/<dat
 updates that episode's size_bytes / duration / voice in episodes_manifest.json, then
 rebuilds feed.xml with generate_feed.py. The espeak-ng episode published by the
 daily cloud task stays untouched if anything here fails.
+
+Captions: while rendering, the start/end time of every sentence is recorded and written
+to 94e35a148cb16749/transcripts/<date>.vtt (WebVTT). The manifest entry gets a
+"transcript" field, which generate_feed.py turns into a <podcast:transcript> tag so
+podcast apps can show read-along captions. A caption failure never blocks the audio.
 """
 import json
 import os
@@ -40,13 +45,84 @@ def pipeline():
     return _pipe
 
 
-def render(text: str, out_mp3: Path) -> None:
-    chunks = []
+_SENT_END = re.compile(r"(?<=[.!?])[\"'\u201d\u2019)\]]*\s+")
+_CLAUSE = re.compile(r"(?<=[,;:\u2014])\s+")
+MAX_CUE_CHARS = 110
+
+
+def split_cues(text: str):
+    """Split a chunk of narration into caption-sized pieces (sentences, then clauses)."""
+    out = []
+    for sent in [t.strip() for t in _SENT_END.split(text) if t and t.strip()]:
+        if len(sent) <= MAX_CUE_CHARS:
+            out.append(sent)
+            continue
+        cur = ""
+        for part in [t for t in _CLAUSE.split(sent) if t]:
+            if cur and len(cur) + 1 + len(part) > MAX_CUE_CHARS:
+                out.append(cur)
+                cur = part
+            else:
+                cur = f"{cur} {part}".strip()
+        if cur:
+            out.append(cur)
+    # A clause with no punctuation can still be long: break it between words.
+    final = []
+    for piece in out:
+        while len(piece) > MAX_CUE_CHARS:
+            cut = piece.rfind(" ", 0, MAX_CUE_CHARS)
+            if cut <= 0:
+                break
+            final.append(piece[:cut])
+            piece = piece[cut + 1:]
+        final.append(piece)
+    return final
+
+
+def cues_for_chunk(text: str, start: float, dur: float):
+    """Spread one rendered chunk's duration over its sentences, by length."""
+    pieces = split_cues(" ".join(str(text).split()))
+    total = sum(len(p) for p in pieces)
+    if not pieces or total == 0 or dur <= 0:
+        return []
+    cues, t = [], start
+    for piece in pieces:
+        d = dur * len(piece) / total
+        cues.append((t, t + d, piece))
+        t += d
+    return cues
+
+
+def _ts(secs: float) -> str:
+    ms = int(round(max(secs, 0) * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d}.{ms % 1000:03d}"
+
+
+def write_vtt(cues, path: Path) -> None:
+    lines = ["WEBVTT", ""]
+    for i, (a, b, text) in enumerate(cues, 1):
+        text = text.replace("-->", "\u2192").replace("&", "&amp;").replace("<", "&lt;")
+        lines += [str(i), f"{_ts(a)} --> {_ts(b)}", text, ""]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def render(text: str, out_mp3: Path):
+    """Render the episode; returns caption cues [(start_s, end_s, text), ...]."""
+    chunks, cues, pos = [], [], 0
     for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
-        for _, _, audio in pipeline()(para, voice=VOICE, speed=SPEED):
-            if audio is not None:
-                chunks.append(np.asarray(audio, dtype=np.float32))
+        for graphemes, _, audio in pipeline()(para, voice=VOICE, speed=SPEED):
+            if audio is None:
+                continue
+            arr = np.asarray(audio, dtype=np.float32)
+            try:
+                cues += cues_for_chunk(graphemes, pos / SR, len(arr) / SR)
+            except Exception as exc:  # captions must never break the audio
+                print(f"caption timing skipped for a chunk: {exc}")
+            chunks.append(arr)
+            pos += len(arr)
         chunks.append(PAUSE)
+        pos += len(PAUSE)
     if not chunks:
         raise RuntimeError("Kokoro produced no audio")
     with tempfile.TemporaryDirectory() as td:
@@ -56,6 +132,7 @@ def render(text: str, out_mp3: Path) -> None:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav),
                         "-ac", "1", "-b:a", "64k", str(mp3)], check=True)
         out_mp3.write_bytes(mp3.read_bytes())
+    return cues
 
 
 def duration_mmss(mp3: Path) -> str:
@@ -66,7 +143,7 @@ def duration_mmss(mp3: Path) -> str:
     return f"{s // 60:02d}:{s % 60:02d}"
 
 
-def update_manifest(date: str, mp3: Path) -> bool:
+def update_manifest(date: str, mp3: Path, transcript: str = "") -> bool:
     path = FEED_DIR / "episodes_manifest.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     entries = data if isinstance(data, list) else data.get("episodes", [])
@@ -80,6 +157,10 @@ def update_manifest(date: str, mp3: Path) -> bool:
     hit["size_bytes"] = mp3.stat().st_size
     hit["duration"] = duration_mmss(mp3)
     hit["voice"] = f"kokoro-{VOICE}"
+    if transcript:
+        hit["transcript"] = transcript
+    else:
+        hit.pop("transcript", None)  # never leave captions timed for older audio
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"manifest: {date} -> {hit['size_bytes']} bytes, {hit['duration']}")
     return True
@@ -97,8 +178,19 @@ def main(paths):
             print(f"skip {date}: {mp3} not published yet")
             continue
         print(f"Rendering {txt} with Kokoro voice {VOICE}")
-        render(txt.read_text(encoding="utf-8"), mp3)
-        changed |= update_manifest(date, mp3)
+        cues = render(txt.read_text(encoding="utf-8"), mp3)
+        vtt = FEED_DIR / "transcripts" / f"{date}.vtt"
+        transcript = ""
+        try:
+            if cues:
+                write_vtt(cues, vtt)
+                transcript = f"transcripts/{vtt.name}"
+                print(f"captions: {len(cues)} cues -> {vtt}")
+        except Exception as exc:
+            print(f"captions not written for {date}: {exc}")
+        if not transcript and vtt.exists():
+            vtt.unlink()
+        changed |= update_manifest(date, mp3, transcript)
     if changed:
         subprocess.run([sys.executable, "generate_feed.py", BASE_URL], cwd=FEED_DIR, check=True)
         print("feed.xml rebuilt")
