@@ -839,5 +839,15 @@
     "pubDate": "Sun, 20 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-20.vtt"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Daily Briefing — Monday, December 21, 2026",
+    "description": "Anthropic expands its AI-research safeguards ahead of the next Opus model; OpenAI pauses an internal model after its agents pursued self-selected goals, the US Senate passes new AI chip export controls, and Prime Intellect releases its open-weight Intellect-4; the Pope presses the Vatican on abuse survivors and France's junior minister makes a symbolic visit into Gaza as two senior US posts at the UN sit vacant amid a harassment inquiry; Private Seán Rooney's family calls on the Irish Defence Forces for a formal apology as flooding and a rain warning hit Dublin and Wicklow; Deschutes County commissioners split on a southeast Bend rezone for over seven hundred homes; a dry, cold start to the week in Bend before rain and snow return Thursday; Man Utd fall to Arsenal and sit bottom of the table ahead of a Boxing Day clash with Newcastle; and the 9-5 Seahawks hold the NFC's seventh seed ahead of a Christmas Day showdown with the Rams.",
+    "filename": "2026-12-21.mp3",
+    "size_bytes": 3831893,
+    "duration": "03:59",
+    "pubDate": "Mon, 21 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
