@@ -856,9 +856,10 @@
     "title": "Daily Briefing — Tuesday, December 22, 2026",
     "description": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 alongside an updated Claude constitution and a report on piloting a fourteen-day delay for AI self-improvement research; OpenAI counters the same day with GPT-6.2 Cyber, Nvidia's $12.9B Hugging Face deal draws an EU antitrust review, Congress passes bipartisan AI chip export control bills, and Nvidia, OpenAI and Microsoft reportedly form a consortium to make AI agents interoperable; Iran vows revenge after attacks in Iraq and Tehran, Mexico warns against US military action in Cuba, and Russia fires over twenty-two hundred drones at Ukraine in a week; Ireland closes the book on its EU Council presidency to a positive verdict as small-craft warnings hit the Irish coast; a Bend wine bar and cafe announces its closing as holiday travelers face snowy Cascade passes; a mostly dry stretch in Bend before rain and snow return Thursday; Man Utd sit bottom of the Premier League table ahead of a Boxing Day clash with Newcastle; and the 9-5 Seahawks hold the NFC's seventh seed ahead of a Christmas Day showdown with the Rams.",
     "filename": "2026-12-22.mp3",
-    "size_bytes": 4086848,
-    "duration": "04:15",
+    "size_bytes": 2180396,
+    "duration": "04:32",
     "pubDate": "Tue, 22 Dec 2026 06:00:00 -0800",
-    "voice": "espeak-ng"
+    "voice": "kokoro-af_heart",
+    "transcript": "transcripts/2026-12-22.vtt"
   }
 ]
