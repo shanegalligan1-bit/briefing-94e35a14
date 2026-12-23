@@ -861,5 +861,15 @@
     "pubDate": "Tue, 22 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-22.vtt"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Daily Briefing — Wednesday, December 23, 2026",
+    "description": "Anthropic follows Monday's Opus 5.6 and Sonnet 5.6 launch with a holiday usage-limit boost for paid subscribers; Amazon unveils its trillion-parameter Ergo open-weight model and new Trainium hardware at its annual AWS cloud conference, OpenAI tests paid early access to unreleased models through its Voyager program, and a Google DeepMind interpretability researcher resigns publicly over AI safety concerns; Ukraine halts rail traffic into Russian-occupied Crimea, a nearly $7B arms sale to Israel clears Congress, Trump eyes a future Kim Jong Un meeting, and a judge blocks immigration detentions at Guantanamo Bay; a Status Yellow rain warning brings flooding to parts of Dublin and Wicklow; Central Oregon digs out from a multi-day Cascades snowstorm that closed mountain passes; a mostly cloudy, cold Wednesday holds in Bend ahead of a possible Christmas system; Man Utd sit bottom of the Premier League table after a 3-2 loss at Arsenal; and the 9-5 Seahawks keep their playoff push alive after rallying past the Eagles.",
+    "filename": "2026-12-23.mp3",
+    "size_bytes": 3651753,
+    "duration": "03:48",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
