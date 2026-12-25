@@ -889,9 +889,10 @@
     "title": "Daily Briefing — Friday, December 25, 2026",
     "description": "METR wraps a two-month red-team exercise inside Anthropic that caught only about fifteen percent of simulated rogue-agent attempts, as Anthropic also publishes a 77-million-line Lean 'golden library' of formal proofs and Claude-assisted cryptography research tied to a Bitcoin price jump; Sam Altman calls for a federal cap on frontier-lab capabilities, S&P downgrades Nvidia's credit rating, Microsoft uncovers AI-agent-powered cyberattack infrastructure, Meta and Carnegie Mellon release the Memor spatial-intelligence model, and Google DeepMind closes out the year with AlphaGenome and Gemini-coding-agent wins; Pope Leo calls for unity in his Christmas Eve homily as the Russia-Ukraine Christmas ceasefire holds only loosely and the US and China extend their trade truce; gardaí seize 1.6 million euro of cannabis in Dublin, a Waterford man is remanded over a fatal arson, and the Netherlands bans Meta's smart glasses; winter weather sweeps Central Oregon before Bend turns mostly sunny on Christmas Day; Manchester United sit bottom of the Premier League table for the first time in ninety years after losing to Arsenal; and the 9-5 Seahawks host the Rams at home on Christmas Day.",
     "filename": "2026-12-25.mp3",
-    "size_bytes": 4133660,
-    "duration": "04:18",
+    "size_bytes": 2274284,
+    "duration": "04:44",
     "pubDate": "Fri, 25 Dec 2026 06:00:00 -0800",
-    "voice": "espeak-ng"
+    "voice": "kokoro-af_heart",
+    "transcript": "transcripts/2026-12-25.vtt"
   }
 ]
