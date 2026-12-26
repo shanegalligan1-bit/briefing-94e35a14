@@ -1,0 +1,257 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.240
+Good morning, Shane.
+
+2
+00:00:01.240 --> 00:00:06.325
+Here's your daily briefing for Saturday, December twenty-sixth, twenty twenty-six.
+
+3
+00:00:06.925 --> 00:00:08.706
+We'll start with Anthropic.
+
+4
+00:00:08.706 --> 00:00:12.927
+Earlier this week, Anthropic rolled out two new flagship models,
+
+5
+00:00:12.927 --> 00:00:16.885
+Claude Opus five point six and Claude Sonnet five point six,
+
+6
+00:00:16.885 --> 00:00:24.140
+adding a new three-D Builds tool that can export files like S-T-L and step files and run physics stress tests,
+
+7
+00:00:24.140 --> 00:00:27.900
+alongside a big jump on coding and automation benchmarks.
+
+8
+00:00:27.900 --> 00:00:30.734
+Anthropic also launched Claude Conjectures,
+
+9
+00:00:30.734 --> 00:00:36.533
+a catalog of candidate biology discoveries surfaced by searching public scientific data,
+
+10
+00:00:36.533 --> 00:00:43.650
+backed by up to one hundred million dollars in grants for scientists to chase down the most promising leads.
+
+11
+00:00:43.650 --> 00:00:50.803
+And an independent evaluator called METR published a report this week on safety testing inside Anthropic,
+
+12
+00:00:50.803 --> 00:00:56.865
+describing hundreds of staged attempts by an AI agent to spin up an unmonitored instance;
+
+13
+00:00:56.865 --> 00:01:01.225
+Anthropic says it's working through the gaps the report flagged.
+
+14
+00:01:01.825 --> 00:01:04.094
+Across the rest of the AI industry,
+
+15
+00:01:04.094 --> 00:01:10.900
+Sam Altman at OpenAI publicly called for a federal agency to set hard capability limits on the handful of
+
+16
+00:01:10.900 --> 00:01:13.169
+labs building the most advanced AI,
+
+17
+00:01:13.169 --> 00:01:17.447
+arguing OpenAI has already slowed its own pace for safety reasons.
+
+18
+00:01:17.447 --> 00:01:24.123
+Microsoft's security team uncovered attacker-run servers coordinating cyberattacks with cheap AI worker
+
+19
+00:01:24.123 --> 00:01:24.577
+agents,
+
+20
+00:01:24.577 --> 00:01:30.800
+finding more than twelve thousand exposed hosts tied to the campaign across dozens of countries.
+
+21
+00:01:30.800 --> 00:01:37.946
+Meta and Carnegie Mellon jointly released an open spatial-intelligence model called Memor that can compress
+
+22
+00:01:37.946 --> 00:01:42.755
+more than a thousand camera views into a single queryable three-D scene.
+
+23
+00:01:42.755 --> 00:01:46.762
+And Google expanded its Gemini-powered "Ask Home" assistant,
+
+24
+00:01:46.762 --> 00:01:53.975
+letting it answer general questions and build automations by voice on smart displays and speakers across the
+
+25
+00:01:53.975 --> 00:01:54.175
+US.
+
+26
+00:01:54.775 --> 00:02:00.936
+Turning to world and US news: Russia launched a ballistic missile strike on Kyiv on Christmas Day,
+
+27
+00:02:00.936 --> 00:02:05.022
+about an hour after a forty-eight-hour holiday ceasefire expired,
+
+28
+00:02:05.022 --> 00:02:08.731
+damaging a residential building and an infrastructure site,
+
+29
+00:02:08.731 --> 00:02:12.377
+with both sides accusing each other of breaking the truce.
+
+30
+00:02:12.377 --> 00:02:13.068
+In Finland,
+
+31
+00:02:13.068 --> 00:02:19.795
+a fighter jet shot down what officials believe was a Russian cruise missile that violated Finnish airspace,
+
+32
+00:02:19.795 --> 00:02:22.875
+prompting Helsinki to summon Russia's ambassador.
+
+33
+00:02:22.875 --> 00:02:25.522
+Florida's state pension fund added Ireland,
+
+34
+00:02:25.522 --> 00:02:31.862
+the Netherlands and Belgium to a financial blacklist over their bans on goods from Israeli settlements,
+
+35
+00:02:31.862 --> 00:02:35.802
+barring the fund from holding those countries' government bonds.
+
+36
+00:02:35.802 --> 00:02:42.204
+And in Nigeria, a stampede at a Christmas charity food event in Calabar killed at least nineteen people,
+
+37
+00:02:42.204 --> 00:02:48.483
+while winter storms back home left roughly one hundred fifty thousand Americans without power over the
+
+38
+00:02:48.483 --> 00:02:48.975
+holiday.
+
+39
+00:02:49.575 --> 00:02:50.893
+Back home in Ireland,
+
+40
+00:02:50.893 --> 00:02:57.042
+the government is set to commission a review of HSE governance and spending after a budget overrun
+
+41
+00:02:57.042 --> 00:03:02.627
+approaching one billion euros forced new spending constraints across four health regions.
+
+42
+00:03:02.627 --> 00:03:07.271
+The Irish Times is also reporting that a Dublin man was murdered in Spain,
+
+43
+00:03:07.271 --> 00:03:09.593
+reportedly by an Irish criminal gang,
+
+44
+00:03:09.593 --> 00:03:14.550
+and that a man was seriously injured in a shooting in Finglas on Christmas Day.
+
+45
+00:03:14.550 --> 00:03:15.262
+Separately,
+
+46
+00:03:15.262 --> 00:03:22.312
+a review found Ireland's refugee appeals tribunal has lost seventy percent of the cases it fought in the High
+
+47
+00:03:22.312 --> 00:03:22.700
+Court.
+
+48
+00:03:23.300 --> 00:03:29.061
+Closer to home, Deschutes County's Sheriff's Office has kicked off its holiday DUII crackdown,
+
+49
+00:03:29.061 --> 00:03:35.803
+joining the national "Drive Sober or Get Pulled Over" campaign with stepped-up patrols through New Year's Day.
+
+50
+00:03:35.803 --> 00:03:42.300
+They're asking folks to line up a sober ride and to call it in if you spot an impaired driver on the road.
+
+51
+00:03:42.900 --> 00:03:48.410
+For weather, expect a blustery Saturday in Bend: rain mixing with high-elevation snow,
+
+52
+00:03:48.410 --> 00:03:53.985
+a high in the mid-forties, and gusty south winds up to around forty-five miles an hour,
+
+53
+00:03:53.985 --> 00:03:57.381
+with about a seventy percent chance of precipitation.
+
+54
+00:03:57.381 --> 00:04:03.788
+No big snow totals down in town, but mountain travel over the Cascade passes could see some impacts,
+
+55
+00:04:03.788 --> 00:04:06.800
+so plan accordingly if you're heading that way.
+
+56
+00:04:07.400 --> 00:04:13.039
+In football, Manchester United lost three-two away to Arsenal at the Emirates last Sunday,
+
+57
+00:04:13.039 --> 00:04:18.115
+with Bruno Fernandes grabbing a brace, including a penalty, but it wasn't enough,
+
+58
+00:04:18.115 --> 00:04:21.874
+and the result left United bottom of the table at Christmas.
+
+59
+00:04:21.874 --> 00:04:27.075
+They're back in action tomorrow, Sunday, hosting Nottingham Forest at Old Trafford.
+
+60
+00:04:27.675 --> 00:04:33.846
+And for the Seahawks: Seattle beat the Rams twenty to thirteen on Christmas night at Lumen Field,
+
+61
+00:04:33.846 --> 00:04:38.745
+a result that helps their playoff positioning heading into the final stretch.
+
+62
+00:04:38.745 --> 00:04:44.025
+They're back in action on January third, on the road against the Carolina Panthers.
+
+63
+00:04:44.625 --> 00:04:45.996
+That's your briefing.
+
+64
+00:04:45.996 --> 00:04:47.825
+Have a good Saturday, Shane.
