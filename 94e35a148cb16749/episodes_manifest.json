@@ -905,5 +905,15 @@
     "pubDate": "Sat, 26 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-26.vtt"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Daily Briefing — Sunday, December 27, 2026",
+    "description": "Anthropic publishes results from the first run of its new model speed-limit policy and opens a Saved Logins beta for paid Claude users; Nvidia's Jensen Huang outlines five open model families and a shift toward leasing chips, Google unveils eighth-generation TPUs aimed at Nvidia, SK Hynix commits ten billion dollars to an AI and chip fund, and a Wall Street Journal probe finds North Korean operatives used ChatGPT, Claude, Gemini and Grok in a four-hundred-million-dollar crypto theft; the first of three Russia-Ukraine Christmas ceasefires is reported holding despite thousands of claimed violations on both sides; Ireland's health minister presses HSE regions to rein in budget overspending; Central Oregon works through another round of holiday storms before a partly sunny Sunday in Bend; Manchester United, bottom of the table at Christmas, host in-form Nottingham Forest; and the Seahawks beat the Rams on Christmas Day to move to ten and five.",
+    "filename": "2026-12-27.mp3",
+    "size_bytes": 3913395,
+    "duration": "04:05",
+    "pubDate": "Sun, 27 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
