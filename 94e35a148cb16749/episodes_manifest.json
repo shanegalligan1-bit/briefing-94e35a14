@@ -916,5 +916,15 @@
     "pubDate": "Sun, 27 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-27.vtt"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Daily Briefing — Monday, December 28, 2026",
+    "description": "Anthropic's Sholto Douglas calls Opus 5.6 the smartest current model but says it's grown overly rule-bound; Google DeepMind's new MultiVerse benchmark shows top agents still fail real-world tasks about a third of the time, OpenAI tightens internal safety review with its new Control Room process, Nvidia open-sources an agent that drives Blender, and Figure AI opens a 400-robot fleet-learning facility; Zelensky says he warned Trump hours before a massive Russian bombardment just ahead of the holiday ceasefire, Congress sends an AI chip export bill to Trump's desk, and the country mourns Clint Eastwood's death at 96; Ireland plans an independent review of HSE governance after a near-billion-euro overrun, and gardai warn against e-scooters for kids amid a holiday road safety crackdown; Deschutes County's Tony DeBone looks back on 16 years in office as the Sheriff's Office pushes a holiday DUII campaign; a mild, breezy Monday in Bend gives way to midweek rain and snow; Manchester United beat Nottingham Forest 2-0 to escape the relegation zone; and the 10-5 Seahawks head to Carolina for a big Week 17 matchup.",
+    "filename": "2026-12-28.mp3",
+    "size_bytes": 4258212,
+    "duration": "04:26",
+    "pubDate": "Mon, 28 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
