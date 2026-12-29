@@ -933,9 +933,10 @@
     "title": "Daily Briefing — Tuesday, December 29, 2026",
     "description": "Anthropic pulls a privacy-flagged device-inspection test from Claude Desktop and apologizes, as a Financial Times report says OpenAI missed Q4 revenue targets and burned $13.5 billion in cash, Geoffrey Hinton renews his call to ban publishing frontier model weights, Sam Altman pitches a new federal AI oversight agency, and Cloudflare reports a surge in agentic cyberattacks; the Russia-Ukraine holiday ceasefire holds into the week; flooding and a rain warning hit Dublin and Wicklow; Central Oregon heads into a soggy, snowy stretch with more storms possible in January; a breezy, cold Tuesday in Bend gives way to snow by New Year's Day; Manchester United build on their win over Nottingham Forest that lifted them off the bottom of the table; and the 10-5 Seahawks take on Carolina Monday night with the NFC's top seed on the line.",
     "filename": "2026-12-29.mp3",
-    "size_bytes": 3852373,
-    "duration": "04:01",
+    "size_bytes": 2095340,
+    "duration": "04:22",
     "pubDate": "Tue, 29 Dec 2026 06:00:00 -0800",
-    "voice": "espeak-ng"
+    "voice": "kokoro-af_heart",
+    "transcript": "transcripts/2026-12-29.vtt"
   }
 ]
