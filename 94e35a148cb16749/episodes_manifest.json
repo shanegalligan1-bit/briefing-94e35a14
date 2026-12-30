@@ -938,5 +938,15 @@
     "pubDate": "Tue, 29 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-29.vtt"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Daily Briefing — Wednesday, December 30, 2026",
+    "description": "Anthropic formally ends the Claude Desktop device-profiling test after privacy backlash, days after updating Claude’s constitution and expanding AI-research safeguards; Meta reportedly pays over $2 billion for AI assistant startup Manus, Google launches a Gemini agent that can handle everyday chores, and OpenAI eyes a 2027 IPO despite revenue growth falling short of targets; U.S.-Cuba tensions simmer after American airstrikes, Putin admits a stray missile crossed into Finnish airspace, and Netanyahu holes up in the Israeli PM’s residence citing security; flooding and rain warnings hit Dublin and Wicklow; Central Oregon steps up New Year’s DUII patrols as snowpack lags behind normal; a wet Wednesday in Bend gives way to snow showers by New Year’s Day; Manchester United close out 2026 against Sunderland after escaping the relegation zone; and the 10-5 Seahawks sit second in the NFC West heading into their final Week 17 tilt with Carolina.",
+    "filename": "2026-12-30.mp3",
+    "size_bytes": 3942235,
+    "duration": "04:06",
+    "pubDate": "Wed, 30 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
