@@ -949,5 +949,15 @@
     "pubDate": "Wed, 30 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-30.vtt"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Daily Briefing — Thursday, December 31, 2026",
+    "description": "Anthropic’s Claude Opus 5.6 and Sonnet 5.6 arrive as Dario Amodei and four other tech CEOs agree to testify before Congress on AI safety; Oracle reportedly borrows up to $16 billion to help finance OpenAI’s new chips, Google says Gemini 4 code was stolen in a cloud breach, Meta’s AI chief draws backlash over remarks that AI will replace workers, and China’s Moore Threads claims a narrow edge over Nvidia’s top chip; fallout continues from the U.S. strikes on Cuba as intelligence doubts emerge and Americans are urged to consider leaving, Russia and Ukraine trade accusations despite a prisoner exchange, and a Kashmir avalanche kills dozens; Ireland’s warmest Christmas on record gives way to a cold, icy New Year’s Eve, and the country mourns Philomena Lee; Bend Police step up DUII patrols for the holiday weekend as a cold, partly snowy New Year’s stretch moves into Central Oregon; Manchester United close out the year with a win over Sunderland; and the 10-5 Seahawks carry a 94 percent playoff chance into their finale against Carolina.",
+    "filename": "2026-12-31.mp3",
+    "size_bytes": 4182143,
+    "duration": "04:21",
+    "pubDate": "Thu, 31 Dec 2026 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
