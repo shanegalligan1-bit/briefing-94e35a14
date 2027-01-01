@@ -960,5 +960,15 @@
     "pubDate": "Thu, 31 Dec 2026 06:00:00 -0800",
     "voice": "kokoro-af_heart",
     "transcript": "transcripts/2026-12-31.vtt"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Daily Briefing — Friday, January 1, 2027",
+    "description": "Anthropic pilots a speed limit on AI self-improvement and updates Claude's constitution; Nvidia agrees to buy Hugging Face for nearly $13 billion and AMD closes its World Labs deal as a new AI chip export-control law takes effect; Serbia's factory blast toll climbs to 21, a building collapse kills 8 in Germany, and a West Coast storm postpones the Rose Parade amid continued Cuba tensions; Ireland rings in the new year with a minimum wage hike and a wave of new Ryanair routes; Bend's roundabout work continues, its wildlife hospital sets a patient record, and snow moves into Central Oregon; Manchester United confirm JJ Gabriel's move to Real Madrid ahead of their trip to Brighton; and the 10-5 Seahawks head to Carolina in the thick of the wild card race.",
+    "filename": "2027-01-01.mp3",
+    "size_bytes": 3821026,
+    "duration": "03:59",
+    "pubDate": "Fri, 01 Jan 2027 06:00:00 -0800",
+    "voice": "espeak-ng"
   }
 ]
