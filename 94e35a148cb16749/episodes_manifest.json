@@ -977,9 +977,10 @@
     "title": "Daily Briefing — Saturday, January 2, 2027",
     "description": "Anthropic apologizes after two privacy slip-ups shared chat titles, location data and device details with a fraud-prevention vendor, and promises new privacy principles and a vendor audit; Nvidia signs a multiyear deal to sell Meta millions of Blackwell and Rubin chips as Google closes in on Nvidia-level chip output and AMD is reportedly squeezed out; Trump raises Canadian auto tariffs to 35 percent as Carney calls it unjustified, avalanches kill dozens in Kashmir, and conflicting reports of explosions in Iran raise tensions despite a White House denial of new US strikes; Dublin and Wicklow face flooding and a rain warning; Bend grapples with housing costs outpacing wages and plans a new Ferguson Road roundabout amid a snowy weekend; Manchester United win back-to-back matches and head to Brighton looking for a third straight win; and the 4-game-winning Seahawks can clinch a wild card berth Sunday at Carolina.",
     "filename": "2027-01-02.mp3",
-    "size_bytes": 3877869,
-    "duration": "04:02",
+    "size_bytes": 2092076,
+    "duration": "04:21",
     "pubDate": "Sat, 02 Jan 2027 06:00:00 -0800",
-    "voice": "espeak-ng"
+    "voice": "kokoro-af_heart",
+    "transcript": "transcripts/2027-01-02.vtt"
   }
 ]
